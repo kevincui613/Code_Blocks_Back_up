@@ -1,0 +1,17 @@
+# depslib dependency file v1.0
+1751853730 source:c:\users\cuicui\desktop\codeblock\´ÞÖÂºÍ10244511422£¨lesson6£©\cbrowser.cpp
+	"CBrowser.h"
+	"Node.h"
+
+1751854602 c:\users\cuicui\desktop\codeblock\´ÞÖÂºÍ10244511422£¨lesson6£©\cbrowser.h
+	<cstddef>
+
+1751853945 c:\users\cuicui\desktop\codeblock\´ÞÖÂºÍ10244511422£¨lesson6£©\node.h
+	<cstddef>
+
+1751853321 source:c:\users\cuicui\desktop\codeblock\´ÞÖÂºÍ10244511422£¨lesson6£©\main.cpp
+	"CBrowser.h"
+	"Node.h"
+	<iostream>
+	<string>
+

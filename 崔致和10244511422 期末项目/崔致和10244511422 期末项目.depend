@@ -1,0 +1,41 @@
+# depslib dependency file v1.0
+1752108694 source:c:\users\cuicui\desktop\codeblock\崔致和10244511422 期末项目\list.cpp
+	"List.h"
+	<fstream>
+	<cstdlib>
+	<iostream>
+
+1752108702 c:\users\cuicui\desktop\codeblock\崔致和10244511422 期末项目\list.h
+	"Person.h"
+	"student.h"
+	"teacher.h"
+	"staff.h"
+
+1752108694 c:\users\cuicui\desktop\codeblock\崔致和10244511422 期末项目\person.h
+	<cstring>
+	<iostream>
+
+1752108694 c:\users\cuicui\desktop\codeblock\崔致和10244511422 期末项目\student.h
+	"Person.h"
+
+1752108694 c:\users\cuicui\desktop\codeblock\崔致和10244511422 期末项目\teacher.h
+	"Person.h"
+
+1752108694 c:\users\cuicui\desktop\codeblock\崔致和10244511422 期末项目\staff.h
+	"Person.h"
+
+1752108694 source:c:\users\cuicui\desktop\codeblock\崔致和10244511422 期末项目\main.cpp
+	"List.h"
+
+1752108712 source:c:\users\cuicui\desktop\codeblock\崔致和10244511422 期末项目\person.cpp
+	"Person.h"
+
+1752108694 source:c:\users\cuicui\desktop\codeblock\崔致和10244511422 期末项目\staff.cpp
+	"Staff.h"
+
+1752108694 source:c:\users\cuicui\desktop\codeblock\崔致和10244511422 期末项目\student.cpp
+	"Student.h"
+
+1752108720 source:c:\users\cuicui\desktop\codeblock\崔致和10244511422 期末项目\teacher.cpp
+	"Teacher.h"
+

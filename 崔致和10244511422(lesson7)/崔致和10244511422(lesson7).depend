@@ -1,0 +1,18 @@
+# depslib dependency file v1.0
+1751943226 source:c:\users\cuicui\desktop\codeblock\´ÞÖÂºÍ10244511422(lesson7)\life.cpp
+	"life.h"
+
+1751942721 c:\users\cuicui\desktop\codeblock\´ÞÖÂºÍ10244511422(lesson7)\life.h
+	<iostream>
+
+1751942714 source:c:\users\cuicui\desktop\codeblock\´ÞÖÂºÍ10244511422(lesson7)\main.cpp
+	"life.h"
+	"utility.h"
+
+1752019688 c:\users\cuicui\desktop\codeblock\´ÞÖÂºÍ10244511422(lesson7)\utility.h
+	<iostream>
+	<string>
+
+1752019648 source:c:\users\cuicui\desktop\codeblock\´ÞÖÂºÍ10244511422(lesson7)\utility.cpp
+	"utility.h"
+

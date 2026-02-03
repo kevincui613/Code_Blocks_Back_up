@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1751594808 source:c:\users\cuicui\desktop\codeblock\´ÞÖÂºÍ10244511422£¨lesson5£©hwa\main.cpp
+	"timetype.h"
+	<iostream>
+
+1751594852 c:\users\cuicui\desktop\codeblock\´ÞÖÂºÍ10244511422£¨lesson5£©hwa\timetype.h
+
+1751594852 source:c:\users\cuicui\desktop\codeblock\´ÞÖÂºÍ10244511422£¨lesson5£©hwa\timetype.cpp
+	"timetype.h"
+	<iostream>
+

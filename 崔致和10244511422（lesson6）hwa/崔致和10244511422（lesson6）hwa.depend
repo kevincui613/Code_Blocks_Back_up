@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1751852228 source:c:\users\cuicui\desktop\codeblock\´ÞÖÂºÍ10244511422£¨lesson6£©hwa\main.cpp
+	<iostream>
+	"stack.cpp"
+
+1751852105 c:\users\cuicui\desktop\codeblock\´ÞÖÂºÍ10244511422£¨lesson6£©hwa\stack.cpp
+	"stack.h"
+
+1751852105 c:\users\cuicui\desktop\codeblock\´ÞÖÂºÍ10244511422£¨lesson6£©hwa\stack.h
+
+1751852105 source:c:\users\cuicui\desktop\codeblock\´ÞÖÂºÍ10244511422£¨lesson6£©hwa\stack.cpp
+	"stack.h"
+

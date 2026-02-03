@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1751510668 source:c:\users\cuicui\desktop\codeblock\崔致和10244511422（lesson 4）作业b\cicle.cpp
+	"cicle.h"
+	<cmath>
+	<iostream>
+
+1751510385 c:\users\cuicui\desktop\codeblock\崔致和10244511422（lesson 4）作业b\cicle.h
+
+1751510668 source:c:\users\cuicui\desktop\codeblock\崔致和10244511422（lesson 4）作业b\main.cpp
+	"cicle.h"
+	<fstream>
+	<iostream>
+

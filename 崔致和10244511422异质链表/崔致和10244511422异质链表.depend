@@ -1,0 +1,58 @@
+# depslib dependency file v1.0
+1752026866 source:c:\users\cuicui\desktop\codeblock\崔致和10244511422异质链表\list.cpp
+	"list.h"
+	<iostream>
+
+1752028296 c:\users\cuicui\desktop\codeblock\崔致和10244511422异质链表\list.h
+	"person.h"
+	<vector>
+
+1752029723 c:\users\cuicui\desktop\codeblock\崔致和10244511422异质链表\person.h
+	<string>
+
+1752029723 source:c:\users\cuicui\desktop\codeblock\崔致和10244511422异质链表\main.cpp
+	<iostream>
+	"list.h"
+	"person.h"
+	"student.h"
+	"teacher.h"
+	"staff.h"
+	"person.h"
+	"student.h"
+	"teacher.h"
+	"staff.h"
+	<iostream>
+	"list.h"
+	"person.h"
+	"student.h"
+	"teacher.h"
+	"staff.h"
+
+1752029722 c:\users\cuicui\desktop\codeblock\崔致和10244511422异质链表\student.h
+	"string.h"
+	"person.h"
+
+1752029723 c:\users\cuicui\desktop\codeblock\崔致和10244511422异质链表\teacher.h
+	"person.h"
+	<string>
+
+1752029722 c:\users\cuicui\desktop\codeblock\崔致和10244511422异质链表\staff.h
+	"person.h"
+	<string>
+
+1752029723 source:c:\users\cuicui\desktop\codeblock\崔致和10244511422异质链表\person.cpp
+	"person.h"
+	<iostream>
+
+1752029723 source:c:\users\cuicui\desktop\codeblock\崔致和10244511422异质链表\staff.cpp
+	"staff.h"
+	<iostream>
+
+1752029723 source:c:\users\cuicui\desktop\codeblock\崔致和10244511422异质链表\student.cpp
+	"student.h"
+	<iostream>
+
+1752029723 source:c:\users\cuicui\desktop\codeblock\崔致和10244511422异质链表\teacher.cpp
+	"teacher.h"
+	<iostream>
+
